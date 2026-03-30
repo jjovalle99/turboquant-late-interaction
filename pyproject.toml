@@ -1,0 +1,28 @@
+[project]
+name = "turboquant"
+version = "0.1.0"
+description = "TurboQuant x ColBERT: Near-optimal compression for late interaction retrieval"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beir>=2.2.0",
+    "hf-transfer>=0.1.9",
+    "matplotlib>=3.10.8",
+    "pandas>=3.0.1",
+    "pylate>=1.4.0",
+    "ranx>=0.3.21",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "torch>=2.9.0",
+    "tqdm>=4.67.3",
+]
+
+[tool.ruff]
+extend-exclude = ["turboquant/"]  # vendored from tonbistudio/turboquant-pytorch
+force-exclude = true  # enforce even when paths are passed explicitly
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "ipywidgets>=8.1.8",
+]
